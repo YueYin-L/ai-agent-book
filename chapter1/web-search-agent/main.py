@@ -204,7 +204,7 @@ def main(argv: Optional[list] = None):
             api_key=api_key,
             base_url=args.base_url,
             model=args.model,
-            verbose=not args.quiet,
+            verbose=not args.quiet,  # 默认打印 ReAct 轨迹
         )
         logger.info("Agent 初始化成功")
     except Exception as e:
