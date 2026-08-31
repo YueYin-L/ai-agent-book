@@ -12,6 +12,7 @@ import os
 import requests
 import time
 
+
 # 设置日志
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
@@ -137,7 +138,7 @@ class WebSearchAgent:
         self.formula_uri = "moonshot/web-search:latest"
         self._formula_tools: Optional[List[Dict[str, Any]]] = None
         self._request_timeout = Config.SEARCH_TIMEOUT
-        self.temperature = 0.6
+        self.temperature = 1
         # 推理模型（Kimi K3）需要充足的输出预算，避免最终答案被截断
         self.max_tokens = 32768
 
